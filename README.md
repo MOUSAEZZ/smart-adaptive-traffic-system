@@ -21,7 +21,7 @@ An AI-assisted adaptive 4-way intersection control system combining **YOLOv8** r
 
 ## Core Control Logic (`live_test_v8.3.py` & `smart_traffic.ino`)
 
-* **Dynamic Green Allocation:** $T_{\text{green}} = \min\!\big(27,\ \max(6,\ 3 + 2(n - 1))\big)\text{ s}$
+* **Dynamic Green Allocation:** $T_{\text{green}} = \min(27, \max(6, 3 + 2(n - 1)))\,\text{s}$
 * **Smart Round-Robin + Density Override:** Follows sequential service (`Lane 1 -> 4`), overriding to the heaviest waiting lane only when the queue difference is $\ge 2$ vehicles relative to the next sequential lane.
 * **Anti-Starvation Guarantee:** Forces service for any waiting lane skipped for `STARVATION_LIMIT = 2` consecutive cycles.
 * **Emergency Vehicle Preemption (EVP):** Geometric validation (aspect ratio `0.5–4.0`, max `35%` ROI area), temporal confirmation (`0.4 s`), active-cycle lock to prevent multi-ambulance ping-pong, and `+5.0 s` emergency base time.

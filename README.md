@@ -70,3 +70,9 @@ An AI-assisted adaptive 4-way intersection control system combining **YOLOv8** r
 ```bash
 pip install numpy pandas scipy matplotlib
 python phase2_simulation.py
+### 2. Run Live Prototype Controller
+```bash
+pip install ultralytics opencv-python onnxruntime pyserial numpy
+python live_test_v8.3.py
+```
+*(Update `ARDUINO_PORT` in `live_test_v8.3.py` if needed; the script automatically enters simulation mode if no Arduino is connected.)*

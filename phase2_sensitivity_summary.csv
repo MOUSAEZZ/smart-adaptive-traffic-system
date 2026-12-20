@@ -1,0 +1,4 @@
+Detection_Recall,Mean_Wait_s,SD_Wait_s,Reduction_vs_Fixed_Pct,t_stat,p_value,Cohens_d,Amb_Mean_Wait_s,Amb_SD_Wait_s
+100% (Ideal),19.0,4.78,51.13,35.86,< 0.0001,3.92,9.96,3.46
+95% Recall,19.7,5.16,49.33,33.93,< 0.0001,3.65,10.26,3.34
+90% Recall,20.38,5.3,47.58,31.87,< 0.0001,3.48,10.69,4.11

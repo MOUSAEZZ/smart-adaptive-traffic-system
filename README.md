@@ -76,3 +76,7 @@ pip install ultralytics opencv-python onnxruntime pyserial numpy
 python live_test_v8.3.py
 ```
 *(Update `ARDUINO_PORT` in `live_test_v8.3.py` if needed; the script automatically enters simulation mode if no Arduino is connected.)*
+
+## Physical Prototype Demo Video
+Live demonstration of the 4-lane intersection prototype (real-time YOLOv8 detection, Arduino Uno 12-LED signaling, and Emergency Vehicle Priority / EVP):
+- **Demo Video:** [`Realsimulation.mp4`](./Realsimulation.mp4) *(Hosted via Git LFS — click **View raw** to download and play)*
